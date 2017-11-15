@@ -69,6 +69,14 @@ In addition, the following crates aggregate the available implementations and al
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
+For instance, the example given earlier might look as follows:
+
+```toml
+[dependencies]
+blas = "0.19"
+blas-src = { version = "0.1", features = ["openblas"] }
+```
+
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
 
