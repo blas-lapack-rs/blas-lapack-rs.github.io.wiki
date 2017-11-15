@@ -63,18 +63,23 @@ The following crates provide implementations of BLAS and LAPACK:
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
-In addition, the following crates aggregate the available implementations and allow one to select one of them by activating an appropriate feature:
+In addition, the following crates aggregate the available implementations:
 
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-For instance, the example given earlier might look as follows:
+They allow one to select an implementation by activating an appropriate feature. For instance, the example given earlier might look as follows:
 
 ```toml
 [dependencies]
 blas = "0.19"
 blas-src = { version = "0.1", features = ["openblas"] }
+```
+
+```rust
+extern crate blas;
+extern crate blas_src;
 ```
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
