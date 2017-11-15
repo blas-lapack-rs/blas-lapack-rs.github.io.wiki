@@ -63,6 +63,12 @@ The following crates provide implementations of BLAS and LAPACK:
 
 * [openblas-src][openblas-src-repository-url] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
+In addition, the following crates are meant to simplify the selection of an implementation:
+
+* [blas-src][blas-src-repository-url] [![Package][blas-src-package-img]][blas-src-package-url] [![Build][blas-src-build-img]][blas-src-build-url]
+
+* [lapack-src][lapack-src-repository-url] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
+
 [blas]: https://en.wikipedia.org/wiki/BLAS
 [lapack]: https://en.wikipedia.org/wiki/LAPACK
 
@@ -151,3 +157,15 @@ The following crates provide implementations of BLAS and LAPACK:
 [accelerate]: https://developer.apple.com/reference/accelerate
 [netlib]: http://www.netlib.org/
 [openblas]: http://www.openblas.net/
+
+[blas-src-build-img]: https://travis-ci.org/blas-lapack-rs/blas-src.svg?branch=master
+[blas-src-build-url]: https://travis-ci.org/blas-lapack-rs/blas-src
+[blas-src-package-img]: https://img.shields.io/crates/v/blas-src.svg
+[blas-src-package-url]: https://crates.io/crates/blas-src
+[blas-src-repository-url]: https://github.com/blas-lapack-rs/blas-src
+
+[lapack-src-build-img]: https://travis-ci.org/blas-lapack-rs/lapack-src.svg?branch=master
+[lapack-src-build-url]: https://travis-ci.org/blas-lapack-rs/lapack-src
+[lapack-src-package-img]: https://img.shields.io/crates/v/lapack-src.svg
+[lapack-src-package-url]: https://crates.io/crates/lapack-src
+[lapack-src-repository-url]: https://github.com/blas-lapack-rs/lapack-src
