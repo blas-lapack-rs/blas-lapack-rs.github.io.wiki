@@ -63,7 +63,7 @@ The following crates provide implementations of BLAS and LAPACK:
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
-In addition, the following crates are meant to simplify the selection of an implementation:
+In addition, the following crates aggregate the available implementations and allow one to select one of them by activating an appropriate feature:
 
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
