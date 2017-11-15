@@ -84,6 +84,8 @@ In addition, the following crates aggregate the available implementations:
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
+The former is meant to be used with BLAS-related crates, whereas the latter with LAPACK-related crates.
+
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
 
