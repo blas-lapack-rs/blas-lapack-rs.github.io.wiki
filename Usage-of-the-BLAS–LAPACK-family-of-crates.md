@@ -65,9 +65,9 @@ The following crates provide implementations of BLAS and LAPACK:
 
 In addition, the following crates aggregate the available implementations and allow one to select one of them by activating an appropriate feature:
 
-* [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Build][blas-src-build-img]][blas-src-build-url]
+* [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
-* [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
+* [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
@@ -161,11 +161,15 @@ In addition, the following crates aggregate the available implementations and al
 [blas-src]: https://github.com/blas-lapack-rs/blas-src
 [blas-src-build-img]: https://travis-ci.org/blas-lapack-rs/blas-src.svg?branch=master
 [blas-src-build-url]: https://travis-ci.org/blas-lapack-rs/blas-src
+[blas-src-documentation-img]: https://docs.rs/blas-src/badge.svg
+[blas-src-documentation-url]: https://docs.rs/blas-src
 [blas-src-package-img]: https://img.shields.io/crates/v/blas-src.svg
 [blas-src-package-url]: https://crates.io/crates/blas-src
 
 [lapack-src]: https://github.com/blas-lapack-rs/lapack-src
 [lapack-src-build-img]: https://travis-ci.org/blas-lapack-rs/lapack-src.svg?branch=master
 [lapack-src-build-url]: https://travis-ci.org/blas-lapack-rs/lapack-src
+[lapack-src-documentation-img]: https://docs.rs/lapack-src/badge.svg
+[lapack-src-documentation-url]: https://docs.rs/lapack-src
 [lapack-src-package-img]: https://img.shields.io/crates/v/lapack-src.svg
 [lapack-src-package-url]: https://crates.io/crates/lapack-src
