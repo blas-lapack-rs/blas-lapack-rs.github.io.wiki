@@ -57,11 +57,11 @@ The separation here is analogous to the one described in the previous section.
 
 The following crates provide implementations of BLAS and LAPACK:
 
-* [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
+* [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Documentation][accelerate-src-documentation-img]][accelerate-src-documentation-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
 
-* [netlib-src] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib])
+* [netlib-src] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Documentation][netlib-src-documentation-img]][netlib-src-documentation-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib])
 
-* [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
+* [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
 In addition, the following crates aggregate the available implementations and allow one to select one of them by activating an appropriate feature:
 
@@ -143,18 +143,24 @@ In addition, the following crates aggregate the available implementations and al
 [accelerate-src]: https://github.com/blas-lapack-rs/accelerate-src
 [accelerate-src-build-img]: https://travis-ci.org/blas-lapack-rs/accelerate-src.svg?branch=master
 [accelerate-src-build-url]: https://travis-ci.org/blas-lapack-rs/accelerate-src
+[accelerate-src-documentation-img]: https://docs.rs/accelerate-src/badge.svg
+[accelerate-src-documentation-url]: https://docs.rs/accelerate-src
 [accelerate-src-package-img]: https://img.shields.io/crates/v/accelerate-src.svg
 [accelerate-src-package-url]: https://crates.io/crates/accelerate-src
 
 [netlib-src]: https://github.com/cmr/netlib-src
 [netlib-src-build-img]: https://travis-ci.org/cmr/netlib-src.svg?branch=master
 [netlib-src-build-url]: https://travis-ci.org/cmr/netlib-src
+[netlib-src-documentation-img]: https://docs.rs/netlib-src/badge.svg
+[netlib-src-documentation-url]: https://docs.rs/netlib-src
 [netlib-src-package-img]: https://img.shields.io/crates/v/netlib-src.svg
 [netlib-src-package-url]: https://crates.io/crates/netlib-src
 
 [openblas-src]: https://github.com/cmr/openblas-src
 [openblas-src-build-img]: https://travis-ci.org/cmr/openblas-src.svg?branch=master
 [openblas-src-build-url]: https://travis-ci.org/cmr/openblas-src
+[openblas-src-documentation-img]: https://docs.rs/openblas-src/badge.svg
+[openblas-src-documentation-url]: https://docs.rs/openblas-src
 [openblas-src-package-img]: https://img.shields.io/crates/v/openblas-src.svg
 [openblas-src-package-url]: https://crates.io/crates/openblas-src
 
