@@ -23,7 +23,7 @@ extern crate blas;
 extern crate openblas_src;
 ```
 
-In addition, there are implementation crates that aggregate other implementation crates in order to provide a single access point to them. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate crates and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
+In addition, there are implementation crates that aggregate other implementation crates in order to provide a single access point to them. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate crate and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
 
 ```toml
 [dependencies]
