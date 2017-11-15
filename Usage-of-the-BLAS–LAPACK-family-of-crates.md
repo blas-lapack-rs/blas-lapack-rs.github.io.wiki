@@ -23,6 +23,21 @@ extern crate blas;
 extern crate openblas_src;
 ```
 
+Alternatively, instead of depending on one particular implementation _directly_, one could depend one of the crates that aggregate all available implementations and select an implementation by activating an appropriate feature. In this scenario, the above `Cargo.toml` and `main.rs` might look the following:
+
+```toml
+[dependencies]
+blas = "0.19"
+blas-src = { version = "0.1", features = ["openblas"] }
+```
+
+and
+
+```rust
+extern crate blas;
+extern crate blas_src;
+```
+
 The following three sections list the available wrapper, binding, and implementation crates.
 
 # Wrappers
@@ -68,21 +83,6 @@ In addition, the following crates aggregate the available implementations:
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
-
-They allow one to select an implementation by activating an appropriate feature. For instance, the `Cargo.toml` given earlier might look as follows:
-
-```toml
-[dependencies]
-blas = "0.19"
-blas-src = { version = "0.1", features = ["openblas"] }
-```
-
-The corresponding `main.rs` might then look as follows:
-
-```rust
-extern crate blas;
-extern crate blas_src;
-```
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
