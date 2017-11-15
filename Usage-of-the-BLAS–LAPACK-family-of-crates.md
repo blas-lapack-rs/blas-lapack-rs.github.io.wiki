@@ -69,13 +69,15 @@ In addition, the following crates aggregate the available implementations:
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-They allow one to select an implementation by activating an appropriate feature. For instance, the example given earlier might look as follows:
+They allow one to select an implementation by activating an appropriate feature. For instance, the `Cargo.toml` shown earlier might look as follows:
 
 ```toml
 [dependencies]
 blas = "0.19"
 blas-src = { version = "0.1", features = ["openblas"] }
 ```
+
+The corresponding `main.rs` might look as follows:
 
 ```rust
 extern crate blas;
