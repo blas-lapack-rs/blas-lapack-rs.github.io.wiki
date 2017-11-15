@@ -23,7 +23,7 @@ extern crate blas;
 extern crate openblas_src;
 ```
 
-Alternatively, instead of depending on one particular implementation _directly_, one could depend on one of the crates that aggregate all the available implementations and select the desired implementation by activating an appropriate feature. In this scenario, the above `Cargo.toml` and `main.rs` might look the following:
+In addition, there are implementation crates that aggregate a number of implementation crates in order to provide a single access point to those individual crates. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate crates and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
 
 ```toml
 [dependencies]
