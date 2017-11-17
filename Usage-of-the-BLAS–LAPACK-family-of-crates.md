@@ -1,14 +1,14 @@
-This page explains how the [BLAS][blas-wiki]–[LAPACK][lapack-wiki] family of crates is supposed to be used.
+This page explains how the [BLAS][blas-wiki]–[LAPACK][lapack-wiki] family of packages is supposed to be used.
 
-There are three types of crates:
+There are three types of packages:
 
 * wrappers,
 * bindings, and
 * implementations.
 
-Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings, which has no significant overhead in practice. Implementations compile (if needed) and link to particular implementations of BLAS and LAPACK.
+Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings with as little overhead as possible. Implementations compile (if needed) and link to particular implementations of BLAS and LAPACK.
 
-In order to be able to work with the chosen wrapper/binding crate, one has to choose an implementation crate as well and add it to the `dependencies` section in `Cargo.toml` along with the wrapper/binding crate. For instance, `Cargo.toml` might look as follows:
+In order to be able to work with the chosen wrapper/binding package, one has to choose an implementation package as well and add it to the `dependencies` section in `Cargo.toml` along with the wrapper/binding package. For instance, `Cargo.toml` might look as follows:
 
 ```toml
 [dependencies]
@@ -16,14 +16,14 @@ blas = "0.19"
 openblas-src = "0.5"
 ```
 
-Remember to mention the implementation crate in the source code as well. For instance, `main.rs` might look as follows: 
+Remember to mention the implementation package in the source code as well. For instance, `main.rs` might look as follows: 
 
 ```rust
 extern crate blas;
 extern crate openblas_src;
 ```
 
-In addition, there are implementation crates that aggregate other implementation crates in order to provide a single access point to them. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate crate and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
+In addition, there are implementation packages that aggregate other implementation packages in order to provide a single access point to them. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate package and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
 
 ```toml
 [dependencies]
@@ -38,11 +38,11 @@ extern crate blas;
 extern crate blas_src;
 ```
 
-The following three sections list the available wrapper, binding, and implementation crates.
+The following three sections list the available wrapper, binding, and implementation packages.
 
 # Wrappers
 
-The following crates provide wrappers for BLAS and LAPACK:
+The following packages provide wrappers for BLAS and LAPACK:
 
 * [blas] [![Package][blas-package-img]][blas-package-url] [![Documentation][blas-documentation-img]][blas-documentation-url] [![Build][blas-build-img]][blas-build-url] (Fortran)
 
@@ -52,11 +52,11 @@ The following crates provide wrappers for BLAS and LAPACK:
 
 * [lapacke] [![Package][lapacke-package-img]][lapacke-package-url] [![Documentation][lapacke-documentation-img]][lapacke-documentation-url] [![Build][lapacke-build-img]][lapacke-build-url] (C)
 
-The `blas` and `cblas` crates contain BLAS functions, whereas `lapack` and `lapacke` contain LAPACK functions. The `blas` and `lapack` crates contain Fortran functions, whereas `cblas` and `lapacke` contain C functions.
+The `blas` and `cblas` packages contain BLAS functions, whereas `lapack` and `lapacke` contain LAPACK functions. The `blas` and `lapack` packages contain Fortran functions, whereas `cblas` and `lapacke` contain C functions.
 
 # Bindings
 
-The following crates provide bindings to BLAS and LAPACK:
+The following packages provide bindings to BLAS and LAPACK:
 
 * [blas-sys] [![Package][blas-sys-package-img]][blas-sys-package-url] [![Documentation][blas-sys-documentation-img]][blas-sys-documentation-url] [![Build][blas-sys-build-img]][blas-sys-build-url] (Fortran)
 
@@ -70,7 +70,7 @@ The separation here is analogous to the one described in the previous section.
 
 # Implementations
 
-The following crates provide implementations of BLAS and LAPACK:
+The following packages provide implementations of BLAS and LAPACK:
 
 * [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Documentation][accelerate-src-documentation-img]][accelerate-src-documentation-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
 
@@ -78,13 +78,13 @@ The following crates provide implementations of BLAS and LAPACK:
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
-In addition, the following crates aggregate the available implementations:
+In addition, the following packages aggregate the available implementations:
 
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-The former is meant to be used with BLAS-related crates, whereas the latter is meant to be used with LAPACK-related crates.
+The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages.
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
