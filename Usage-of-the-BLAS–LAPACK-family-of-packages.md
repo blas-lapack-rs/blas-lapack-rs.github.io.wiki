@@ -38,7 +38,7 @@ extern crate blas;
 extern crate blas_src;
 ```
 
-The following three sections list the available wrappers, bindings, and implementations.
+The following sections list the available wrapper, binding, and implementation packages.
 
 # Wrappers
 
