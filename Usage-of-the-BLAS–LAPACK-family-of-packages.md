@@ -69,20 +69,7 @@ In addition, there are the following packages that aggregate the above implement
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, the desired implementation is selected by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
-
-```toml
-[dependencies]
-blas = "0.19"
-blas-src = { version = "0.1", features = ["openblas"] }
-```
-
-and
-
-```rust
-extern crate blas;
-extern crate blas_src;
-```
+The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, the desired implementation is selected by activating an appropriate feature.
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
