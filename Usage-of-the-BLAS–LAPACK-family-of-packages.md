@@ -63,7 +63,7 @@ The following packages provide implementations of BLAS and LAPACK:
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
-In addition, there are the following implementation packages that aggregate the above ones in order to provide a single access point to them:
+In addition, there are the following packages that aggregate the above implementation packages in order to provide a single access point to them:
 
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
