@@ -23,21 +23,6 @@ extern crate blas;
 extern crate openblas_src;
 ```
 
-In addition, there are implementation packages that aggregate other implementation packages in order to provide a single access point to them. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate package and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
-
-```toml
-[dependencies]
-blas = "0.19"
-blas-src = { version = "0.1", features = ["openblas"] }
-```
-
-and
-
-```rust
-extern crate blas;
-extern crate blas_src;
-```
-
 The following sections list the available wrapper, binding, and implementation packages.
 
 # Wrappers
@@ -78,13 +63,26 @@ The following packages provide implementations of BLAS and LAPACK:
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
-In addition, the following packages aggregate the available implementations:
+In addition, there are the following implementation packages that aggregate the above ones in order to provide a single access point to them:
 
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages.
+The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate package and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
+
+```toml
+[dependencies]
+blas = "0.19"
+blas-src = { version = "0.1", features = ["openblas"] }
+```
+
+and
+
+```rust
+extern crate blas;
+extern crate blas_src;
+```
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
