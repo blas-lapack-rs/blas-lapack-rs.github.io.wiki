@@ -69,7 +69,7 @@ In addition, there are the following packages that aggregate the above implement
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, instead of depending on one particular implementation _directly_, one declares a dependency on an aggregate implementation package and selects the desired implementation by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
+The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, the desired implementation is selected by activating an appropriate feature. For instance, the above `Cargo.toml` and `main.rs` might look the following:
 
 ```toml
 [dependencies]
