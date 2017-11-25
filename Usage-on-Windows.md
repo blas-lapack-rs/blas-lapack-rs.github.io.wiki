@@ -1,1 +1,1 @@
-See [blas/#27](https://github.com/blas-lapack-rs/blas/issues/27).
+See [openblas-src/#22](https://github.com/cmr/openblas-src/issues/22).
