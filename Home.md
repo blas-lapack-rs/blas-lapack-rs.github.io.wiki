@@ -1,3 +1,5 @@
+# Usage of the BLAS–LAPACK family of packages
+
 This page explains how the [BLAS][blas-wiki]–[LAPACK][lapack-wiki] family of packages is supposed to be used.
 
 There are three types of packages:
