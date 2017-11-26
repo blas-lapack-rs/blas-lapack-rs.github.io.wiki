@@ -16,7 +16,7 @@ blas = "0.19"
 openblas-src = "0.5"
 ```
 
-Remember to mention the source package in the source code as well. For instance, `main.rs` might look as follows: 
+Remember to mention the source package in the code as well. For instance, `main.rs` might look as follows: 
 
 ```rust
 extern crate blas;
