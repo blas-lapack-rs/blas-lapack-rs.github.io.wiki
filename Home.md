@@ -4,11 +4,11 @@ There are three types of packages:
 
 * wrappers,
 * bindings, and
-* implementations.
+* sources.
 
-Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings with as little overhead as possible. Implementations compile (if needed) and link to particular implementations of BLAS and LAPACK.
+Wrappers operate on Rust types, such as `isize` and `f32`, whereas bindings operate on C types from `libc`, such as `c_int` and `c_float`. Internally, wrappers invoke the corresponding bindings with as little overhead as possible. Sources compile (if needed) and link to particular implementations of BLAS and LAPACK.
 
-In order to be able to work with the chosen wrapper/binding package, one has to choose an implementation package as well and add it to the `dependencies` section in `Cargo.toml` along with the wrapper/binding package. For instance, `Cargo.toml` might look as follows:
+In order to be able to work with the chosen wrapper/binding package, one has to choose a source package as well and add it to the `dependencies` section in `Cargo.toml` along with the wrapper/binding package. For instance, `Cargo.toml` might look as follows:
 
 ```toml
 [dependencies]
@@ -16,14 +16,14 @@ blas = "0.19"
 openblas-src = "0.5"
 ```
 
-Remember to mention the implementation package in the source code as well. For instance, `main.rs` might look as follows: 
+Remember to mention the source package in the source code as well. For instance, `main.rs` might look as follows: 
 
 ```rust
 extern crate blas;
 extern crate openblas_src;
 ```
 
-The following sections list the available wrapper, binding, and implementation packages.
+The following sections list the available wrapper, binding, and source packages.
 
 # Wrappers
 
@@ -53,9 +53,9 @@ The following packages provide bindings to BLAS and LAPACK:
 
 The separation here is analogous to the one described in the previous section.
 
-# Implementations
+# Sources
 
-The following packages provide implementations of BLAS and LAPACK:
+The following packages provide sources of BLAS and LAPACK:
 
 * [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Documentation][accelerate-src-documentation-img]][accelerate-src-documentation-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
 
@@ -63,7 +63,7 @@ The following packages provide implementations of BLAS and LAPACK:
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
 
-In addition, there are the following packages that aggregate the above implementation packages in order to provide a single access point to them:
+In addition, there are the following packages that aggregate the above source packages in order to provide a single access point to them:
 
 * [blas-src] [![Package][blas-src-package-img]][blas-src-package-url] [![Documentation][blas-src-documentation-img]][blas-src-documentation-url] [![Build][blas-src-build-img]][blas-src-build-url]
 
