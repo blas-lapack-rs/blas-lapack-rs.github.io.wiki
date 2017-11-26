@@ -55,7 +55,7 @@ The separation here is analogous to the one described in the previous section.
 
 # Sources
 
-The following packages provide imlementations of BLAS and LAPACK:
+The following packages provide concrete implementations of BLAS and LAPACK:
 
 * [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Documentation][accelerate-src-documentation-img]][accelerate-src-documentation-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
 
