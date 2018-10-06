@@ -150,17 +150,17 @@ The former is meant to be used with BLAS-related packages, whereas the latter is
 [accelerate-src-package-img]: https://img.shields.io/crates/v/accelerate-src.svg
 [accelerate-src-package-url]: https://crates.io/crates/accelerate-src
 
-[netlib-src]: https://github.com/cmr/netlib-src
-[netlib-src-build-img]: https://travis-ci.org/cmr/netlib-src.svg?branch=master
-[netlib-src-build-url]: https://travis-ci.org/cmr/netlib-src
+[netlib-src]: https://github.com/blas-lapack-rs/netlib-src
+[netlib-src-build-img]: https://travis-ci.org/blas-lapack-rs/netlib-src.svg?branch=master
+[netlib-src-build-url]: https://travis-ci.org/blas-lapack-rs/netlib-src
 [netlib-src-documentation-img]: https://docs.rs/netlib-src/badge.svg
 [netlib-src-documentation-url]: https://docs.rs/netlib-src
 [netlib-src-package-img]: https://img.shields.io/crates/v/netlib-src.svg
 [netlib-src-package-url]: https://crates.io/crates/netlib-src
 
-[openblas-src]: https://github.com/cmr/openblas-src
-[openblas-src-build-img]: https://travis-ci.org/cmr/openblas-src.svg?branch=master
-[openblas-src-build-url]: https://travis-ci.org/cmr/openblas-src
+[openblas-src]: https://github.com/blas-lapack-rs/openblas-src
+[openblas-src-build-img]: https://travis-ci.org/blas-lapack-rs/openblas-src.svg?branch=master
+[openblas-src-build-url]: https://travis-ci.org/blas-lapack-rs/openblas-src
 [openblas-src-documentation-img]: https://docs.rs/openblas-src/badge.svg
 [openblas-src-documentation-url]: https://docs.rs/openblas-src
 [openblas-src-package-img]: https://img.shields.io/crates/v/openblas-src.svg
