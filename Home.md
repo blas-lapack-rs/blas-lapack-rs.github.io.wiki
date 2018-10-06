@@ -59,6 +59,8 @@ The following packages provide concrete implementations of BLAS and LAPACK:
 
 * [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Documentation][accelerate-src-documentation-img]][accelerate-src-documentation-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
 
+* [intel-mkl-src] [![Package][intel-mkl-package-img]][intel-mkl-package-url] [![Documentation][intel-mkl-documentation-img]][intel-mkl-documentation-url] [![Build][intel-mkl-build-img]][intel-mkl-build-url] ([Intel MKL])
+
 * [netlib-src] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Documentation][netlib-src-documentation-img]][netlib-src-documentation-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib])
 
 * [openblas-src] [![Package][openblas-src-package-img]][openblas-src-package-url] [![Documentation][openblas-src-documentation-img]][openblas-src-documentation-url] [![Build][openblas-src-build-img]][openblas-src-build-url] ([OpenBLAS])
@@ -149,6 +151,14 @@ The former is meant to be used with BLAS-related packages, whereas the latter is
 [accelerate-src-documentation-url]: https://docs.rs/accelerate-src
 [accelerate-src-package-img]: https://img.shields.io/crates/v/accelerate-src.svg
 [accelerate-src-package-url]: https://crates.io/crates/accelerate-src
+
+[intel-mkl-src]: https://github.com/termoshtt/intel-mkl-src
+[intel-mkl-src-build-img]: https://travis-ci.org/termoshtt/intel-mkl-src.svg?branch=master
+[intel-mkl-src-build-url]: https://travis-ci.org/termoshtt/intel-mkl-src
+[intel-mkl-src-documentation-img]: https://docs.rs/intel-mkl-src/badge.svg
+[intel-mkl-src-documentation-url]: https://docs.rs/intel-mkl-src
+[intel-mkl-src-package-img]: https://img.shields.io/crates/v/intel-mkl-src.svg
+[intel-mkl-src-package-url]: https://crates.io/crates/intel-mkl-src
 
 [netlib-src]: https://github.com/blas-lapack-rs/netlib-src
 [netlib-src-build-img]: https://travis-ci.org/blas-lapack-rs/netlib-src.svg?branch=master
