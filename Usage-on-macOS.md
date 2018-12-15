@@ -1,1 +1,1 @@
-See [netlib-src/#7](https://github.com/blas-lapack-rs/netlib-src/issues/7).
+See [netlib-src/#7](https://github.com/blas-lapack-rs/netlib-src/issues/7) and also [blas/#28](https://github.com/blas-lapack-rs/blas/issues/28).
