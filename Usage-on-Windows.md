@@ -1,1 +1,1 @@
-In the case of OpenBLAS, check [relevant issues](https://github.com/blas-lapack-rs/openblas-src/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Awindows) in `openblas-src`.
+In the case of OpenBLAS, check [relevant issues](https://github.com/blas-lapack-rs/openblas-src/issues?q=is%3Aissue+label%3Awindows) in `openblas-src`.
