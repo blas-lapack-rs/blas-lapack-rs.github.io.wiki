@@ -12,8 +12,8 @@ In order to be able to work with the chosen wrapper/binding package, one has to 
 
 ```toml
 [dependencies]
-blas = "0.19"
-openblas-src = "0.5"
+blas = "0.20"
+openblas-src = "0.8"
 ```
 
 Remember to mention the source package in the code as well. For instance, `main.rs` might look as follows: 
