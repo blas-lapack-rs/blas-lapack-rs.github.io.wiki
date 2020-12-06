@@ -59,6 +59,8 @@ The following packages provide concrete implementations of BLAS and LAPACK:
 
 * [accelerate-src] [![Package][accelerate-src-package-img]][accelerate-src-package-url] [![Documentation][accelerate-src-documentation-img]][accelerate-src-documentation-url] [![Build][accelerate-src-build-img]][accelerate-src-build-url] ([Apple][accelerate], macOS only, no LAPACKE)
 
+* [blis-src] [![Package][blis-src-package-img]][blis-src-package-url] [![Documentation][blis-src-documentation-img]][blis-src-documentation-url] [![Build][blis-src-build-img]][blis-src-build-url] ([BLIS])
+
 * [intel-mkl-src] [![Package][intel-mkl-src-package-img]][intel-mkl-src-package-url] [![Documentation][intel-mkl-src-documentation-img]][intel-mkl-src-documentation-url] [![Build][intel-mkl-src-build-img]][intel-mkl-src-build-url] ([Intel MKL])
 
 * [netlib-src] [![Package][netlib-src-package-img]][netlib-src-package-url] [![Documentation][netlib-src-documentation-img]][netlib-src-documentation-url] [![Build][netlib-src-build-img]][netlib-src-build-url] ([Netlib])
@@ -71,12 +73,18 @@ In addition, there are the following packages that aggregate the above source pa
 
 * [lapack-src] [![Package][lapack-src-package-img]][lapack-src-package-url] [![Documentation][lapack-src-documentation-img]][lapack-src-documentation-url] [![Build][lapack-src-build-img]][lapack-src-build-url]
 
-The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, the desired implementation is selected by activating an appropriate feature.
+The former is meant to be used with BLAS-related packages, whereas the latter is meant to be used with LAPACK-related packages. In this case, the desired implementation is selected by activating an appropriate feature, as in:
+
+```toml
+[dependencies]
+blas-src = { version = "0.7", features = ["blis"] }
+```
 
 [blas-wiki]: https://en.wikipedia.org/wiki/BLAS
 [lapack-wiki]: https://en.wikipedia.org/wiki/LAPACK
 
 [accelerate]: https://developer.apple.com/reference/accelerate
+[blis]: https://github.com/flame/blis
 [intel mkl]: https://software.intel.com/en-us/mkl
 [netlib]: http://www.netlib.org/
 [openblas]: http://www.openblas.net/
@@ -152,6 +160,14 @@ The former is meant to be used with BLAS-related packages, whereas the latter is
 [accelerate-src-documentation-url]: https://docs.rs/accelerate-src
 [accelerate-src-package-img]: https://img.shields.io/crates/v/accelerate-src.svg
 [accelerate-src-package-url]: https://crates.io/crates/accelerate-src
+
+[blis-src]: https://github.com/blas-lapack-rs/blis-src
+[blis-src-build-img]: https://github.com/blas-lapack-rs/blis-src/workflows/Rust/badge.svg
+[blis-src-build-url]: https://github.com/blas-lapack-rs/blis-src/actions
+[blis-src-documentation-img]: https://docs.rs/blis-src/badge.svg
+[blis-src-documentation-url]: https://docs.rs/blis-src
+[blis-src-package-img]: https://img.shields.io/crates/v/blis-src.svg
+[blis-src-package-url]: https://crates.io/crates/blis-src
 
 [intel-mkl-src]: https://github.com/termoshtt/rust-intel-mkl
 [intel-mkl-src-build-img]: https://travis-ci.org/termoshtt/rust-intel-mkl.svg?branch=master
